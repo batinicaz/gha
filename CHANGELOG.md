@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.16.23](https://github.com/batinicaz/gha/compare/v1.16.22...v1.16.23) (2026-12-04)
+
 ### [1.16.22](https://github.com/batinicaz/gha/compare/v1.16.21...v1.16.22) (2026-12-02)
 
 ### [1.16.21](https://github.com/batinicaz/gha/compare/v1.16.20...v1.16.21) (2026-11-26)
