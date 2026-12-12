@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.16.27](https://github.com/batinicaz/gha/compare/v1.16.26...v1.16.27) (2026-12-12)
+
+
+### Bug Fixes
+
+* do not raise updates for docker images if timestamps not returned ([#196](https://github.com/batinicaz/gha/issues/196)) ([8f313ec](https://github.com/batinicaz/gha/commit/8f313ec520d32ea912c95c688941e307ad823f88))
+
 ### [1.16.26](https://github.com/batinicaz/gha/compare/v1.16.25...v1.16.26) (2026-12-08)
 
 ### [1.16.25](https://github.com/batinicaz/gha/compare/v1.16.24...v1.16.25) (2026-12-08)
