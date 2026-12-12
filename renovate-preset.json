@@ -88,6 +88,12 @@
       "internalChecksFilter": "strict"
     },
     {
+      "description": "Hold Docker Hub updates when the release timestamp is missing",
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["docker.io/**"],
+      "minimumReleaseAgeBehaviour": "timestamp-required"
+    },
+    {
       "description": "Disable automerge for pre-1.0 dependencies",
       "matchCurrentVersion": "<1.0.0",
       "automerge": false
